@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaigns | Humtine.org</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="demo-banner" role="status">
+    <strong>Demo website:</strong> This is a student learning project. No real donations are accepted and no real money is collected.
+  </div>
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="Humtine logo" class="nav-logo-img">Humtine
+      </a>
+      <ul class="nav-links">
+        <li><a href="campaigns.html" class="active">Campaigns</a></li>
+        <li><a href="index.html#how-it-works">How it works</a></li>
+        <li><a href="index.html#transparency">Proof of Utilization</a></li>
+        <li><a href="index.html#group">Groups</a></li>
+        <li><a href="index.html#about">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="campaign-list-page">
+    <div class="container">
+      <div class="campaign-list-heading">
+        <div class="section-label">All Campaigns</div>
+        <h1>Explore every appeal</h1>
+        <p>Choose a cause and follow the funds raised, campaign goals, and documented progress.</p>
+      </div>
+      <div id="campaignListStatus" class="campaign-list-status" role="status">Loading campaigns...</div>
+      <div id="campaignListGrid" class="campaign-list-grid" aria-live="polite"></div>
+      <div class="campaign-list-back"><a href="campaigns.html">← Back to featured campaigns</a></div>
+    </div>
+  </main>
+
+  <footer class="footer campaign-list-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Humtine.org — Student learning project. Demo mode only.</span>
+        <a href="index.html">Return to home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="js/firebase.js"></script>
+  <script src="js/campaigns.js"></script>
+</body>
+</html>
