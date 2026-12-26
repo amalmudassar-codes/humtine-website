@@ -4,8 +4,8 @@ A transparent demo donation website.
 
 Live Website: humtine.netlify.app
 
-Screenshot One: screenshot-one.png
-Screenshot Two: screenshot-two.png
+Screenshot One: screenshot1.png
+Screenshot Two: screenshot2.png
 
 Humtine is a student learning project and a transparent donation website made for the people of Palestine, through Pakistan.
 
