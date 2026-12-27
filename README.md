@@ -2,7 +2,7 @@
 A transparent demo donation website.
 # Humtine - Transparent Donation Website
 
-Live Website: humtine.netlify.app
+Live Website: https://humtine.netlify.app/
 
 Screenshot One: https://github.com/amalmudassar-codes/humtine-website/blob/main/screenshot1.png
 Screenshot Two: https://github.com/amalmudassar-codes/humtine-website/blob/main/screenshot2.png
